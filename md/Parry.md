@@ -1,0 +1,1 @@
+1972 - Nasceu o Parry, um projeto que seria a "ELISA mais sofisticado" e cada vez que conversava com alguem, já sabia oque falar com outras pessoas.
